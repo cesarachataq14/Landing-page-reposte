@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Repostería TITA'S: más de 16 años creando tortas, postres artesanales y comidas para eventos que superan tus expectativas.">
+  <title>Repostería TITA'S | Más de 16 años endulzando tus momentos</title>
+
+  <!-- Tipografías (Google Fonts): Playfair Display (títulos), Poppins (textos) y Dancing Script (detalles decorativos) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Hoja de estilos principal -->
+  <link rel="stylesheet" href="Styles.css">
+</head>
+<body>
+
+  <!-- ============================================================
+       1. INICIO: LOGO Y PRESENTACIÓN
+       ============================================================ -->
+  <header class="topbar">
+    <div class="container topbar__inner">
+
+      <!-- ======================= LOGO =======================
+           Este es un logo REFERENCIAL hecho con CSS.
+           PARA REEMPLAZARLO por el logo real:
+           1) Guarda tu logo en la carpeta del proyecto, ej.: img/logo-titas.png
+           2) Borra el bloque <div class="logo-placeholder">...</div>
+           3) Descomenta la siguiente línea:
+           <img class="logo-img" src="img/logo-titas.png" alt="Logo de Repostería TITA'S" width="180" height="70">
+           ===================================================== -->
+      <div class="logo-placeholder" aria-label="Logo de Repostería TITA'S">
+        <span class="logo-placeholder__icon" aria-hidden="true">🧁</span>
+        <span class="logo-placeholder__text">
+          <small>Repostería</small>
+          TITA'S
+        </span>
+      </div>
+
+      <p class="topbar__badge">✦ Más de 16 años de dulce trayectoria ✦</p>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO / PRESENTACIÓN -->
+    <section class="hero">
+      <div class="container hero__grid">
+
+        <div class="hero__text">
+          <p class="eyebrow">Hecho a mano, hecho con amor</p>
+          <h1 class="hero__title">
+            Cada celebración merece un sabor
+            <span class="highlight">inolvidable</span>
+          </h1>
+          <p class="hero__lead">
+            En <strong>Repostería TITA'S</strong> llevamos <strong>más de 16 años</strong> convirtiendo
+            ingredientes seleccionados en tortas, postres y banquetes que se recuerdan. Nuestra receta
+            secreta es sencilla: <em>calidad artesanal en cada detalle</em> y el compromiso de
+            <strong>superar las expectativas</strong> de cada cliente, en cada pedido.
+          </p>
+
+          <ul class="stats" aria-label="Lo que nos distingue">
+            <li class="stats__item">
+              <span class="stats__num">+16</span>
+              <span class="stats__label">años de experiencia</span>
+            </li>
+            <li class="stats__item">
+              <span class="stats__num">100%</span>
+              <span class="stats__label">artesanal</span>
+            </li>
+            <li class="stats__item">
+              <span class="stats__num">+50</span>
+              <span class="stats__label">platos por evento</span>
+            </li>
+          </ul>
+        </div>
+
+        <figure class="hero__media">
+          <!-- IMAGEN 1 de 4 (TAMAÑO GRANDE – protagonista del hero)
+               Imagen referencial de Unsplash. REEMPLAZAR por una foto real de tu mejor torta.
+               Ej.: src="img/torta-destacada.jpg"  (recomendado: vertical, mínimo 900x1100 px) -->
+          <img
+            class="hero__img"
+            src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=900&q=80"
+            alt="Torta de chocolate artesanal decorada de Repostería TITA'S"
+            width="900" height="1100">
+          <figcaption class="hero__tag">
+            <span class="hero__tag-script">¡Recién horneado!</span>
+            Siente el inconfundible aroma del verdadero sabor casero
+          </figcaption>
+        </figure>
+
+      </div>
+    </section>
+
+    <!-- LISTÓN GIRATORIO 3D (solo visual, no interactivo)
+         Efecto "pelota con listón": 13 paneles forman un anillo alrededor de una esfera
+         y giran 360° sin detenerse. El visitante ve 4-5 cuadros al frente y, a medida
+         que gira, aparecen los demás en un ciclo infinito.
+         IMPORTANTE: el anillo está calculado para 13 cuadros (--i del 0 al 12).
+         Las mini-fotos referenciales están en la carpeta img/ para reemplazarlas fácilmente. -->
+    <section class="carousel" aria-label="Todos los productos de Repostería TITA'S">
+      <div class="container">
+        <p class="eyebrow">Gira, mira y antójate</p>
+        <h2 class="section-title">Todo lo que preparamos para ti</h2>
+      </div>
+
+      <div class="carousel__scene">
+        <!-- Esfera central ("la pelota"): texto en la parte superior, siempre visible sobre el listón -->
+        <div class="carousel__ball" aria-hidden="true">
+          <div class="carousel__ball-header">
+            <span class="carousel__brand"><small>Repostería</small>TITA´S</span>
+            <span class="carousel__years">Todo lo rico en un lugar</span>
+          </div>
+        </div>
+
+        <!-- Listón de 13 cuadros que gira alrededor de la esfera -->
+        <div class="carousel__stage">
+          <ul class="carousel__ring">
+            <li style="--i:0"><img class="carousel__thumb" src="https://images.unsplash.com/photo-1535254973040-607b474cb50d?auto=format&fit=crop&w=120&h=120&q=80" alt="" width="36" height="36"><span>Tortas matrimoniales</span></li>
+            <li style="--i:1"><span class="carousel__emoji" aria-hidden="true">🎂</span><span>Tortas de cumpleaños</span></li>
+            <li style="--i:2"><img class="carousel__thumb" src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=120&h=120&q=80" alt="" width="36" height="36"><span>Tortas personalizadas</span></li>
+            <li style="--i:3"><img class="carousel__thumb" src="img/alfajores.jpg" alt="" width="36" height="36"><span>Alfajores</span></li>
+            <li style="--i:4"><img class="carousel__thumb" src="img/kekes.jpg" alt="" width="36" height="36"><span>Kekes de casa</span></li>
+            <li style="--i:5"><img class="carousel__thumb" src="img/empanadas.jpg" alt="" width="36" height="36"><span>Empanadas</span></li>
+            <li style="--i:6"><img class="carousel__thumb" src="img/cheesecake.jpg" alt="" width="36" height="36"><span>Cheesecake</span></li>
+            <li style="--i:7"><img class="carousel__thumb" src="img/tres-leches.jpg" alt="" width="36" height="36"><span>Tres leches</span></li>
+            <li style="--i:8"><img class="carousel__thumb" src="img/tartaletas.jpg" alt="" width="36" height="36"><span>Tartaletas</span></li>
+            <li style="--i:9"><img class="carousel__thumb" src="img/pionono.jpg" alt="" width="36" height="36"><span>Pionono</span></li>
+            <li style="--i:10"><img class="carousel__thumb" src="img/mil-hojas.jpg" alt="" width="36" height="36"><span>Mil hojas</span></li>
+            <li style="--i:11"><span class="carousel__emoji" aria-hidden="true">🍽️</span><span>Comidas para eventos</span></li>
+            <li style="--i:12" class="carousel__more"><span class="carousel__emoji" aria-hidden="true">✨</span><span>y más...</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- NUESTRA ESENCIA -->
+    <section class="values">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Nuestra esencia</p>
+          <h2 class="section-title">El dulce secreto de TITA'S</h2>
+        </header>
+
+        <div class="values__grid">
+          <article class="value-card">
+            <span class="value-card__icon" aria-hidden="true">🥚</span>
+            <h3>Ingredientes seleccionados</h3>
+            <p>Elegimos insumos frescos y de primera calidad, porque el buen sabor empieza desde el origen.</p>
+          </article>
+          <article class="value-card value-card--accent">
+            <span class="value-card__icon" aria-hidden="true">👩‍🍳</span>
+            <h3>Elaboración artesanal</h3>
+            <p>Cada producto se prepara a mano, con paciencia y recetas perfeccionadas a lo largo de nuestra trayectoria.</p>
+          </article>
+          <article class="value-card">
+            <span class="value-card__icon" aria-hidden="true">💛</span>
+            <h3>Superamos expectativas</h3>
+            <p>Escuchamos tu idea y la hacemos realidad, cuidando cada detalle para que tu evento brille.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         2. CATÁLOGO DE PRODUCTOS Y SERVICIOS
+         ============================================================ -->
+    <section class="catalog-intro">
+      <div class="container">
+        <p class="eyebrow eyebrow--light">Nuestro catálogo</p>
+        <h2 class="section-title section-title--light">Tres mundos de sabor para cada ocasión</h2>
+        <ol class="catalog-intro__steps">
+          <li><span>01</span> Tortas</li>
+          <li><span>02</span> Postres</li>
+          <li><span>03</span> Comidas para eventos</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ---------- 2.1 TORTAS ---------- -->
+    <section class="category category--cakes">
+      <div class="container category__grid">
+
+        <figure class="category__media category__media--tall">
+          <!-- IMAGEN 2 de 4 (TAMAÑO MEDIANO-ALTO – formato vertical)
+               Imagen referencial de Unsplash. REEMPLAZAR por una foto real de una torta matrimonial.
+               Ej.: src="img/torta-matrimonial.jpg"  (recomendado: vertical, 700x900 px) -->
+          <img
+            src="https://images.unsplash.com/photo-1535254973040-607b474cb50d?auto=format&fit=crop&w=700&q=80"
+            alt="Torta matrimonial de varios pisos decorada con flores"
+            width="700" height="900">
+        </figure>
+
+        <div class="category__content">
+          <p class="category__number">01</p>
+          <h2 class="category__title">Tortas</h2>
+          <p class="category__lead">
+            Diseñamos tortas que son el centro de atención de tu celebración: hermosas a la vista y
+            deliciosas en cada bocado.
+          </p>
+
+          <div class="cake-list">
+            <article class="cake-item">
+              <span class="cake-item__icon" aria-hidden="true">💍</span>
+              <div>
+                <h3>Matrimoniales</h3>
+                <p>Elegantes tortas de uno o varios pisos, decoradas a la medida del gran día y del estilo de la pareja.</p>
+              </div>
+            </article>
+            <article class="cake-item">
+              <span class="cake-item__icon" aria-hidden="true">🎂</span>
+              <div>
+                <h3>De cumpleaños</h3>
+                <p>Para niños, jóvenes y adultos: sabores clásicos y rellenos irresistibles que hacen sonreír a todos.</p>
+              </div>
+            </article>
+            <article class="cake-item">
+              <span class="cake-item__icon" aria-hidden="true">🎨</span>
+              <div>
+                <h3>Personalizadas</h3>
+                <p>Tu idea, tu temática, tus colores. Creamos una torta única para bautizos, graduaciones, aniversarios y más.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ---------- 2.2 POSTRES ---------- -->
+    <section class="category category--desserts">
+      <div class="container category__grid category__grid--reverse">
+
+        <div class="category__content">
+          <p class="category__number">02</p>
+          <h2 class="category__title">Postres</h2>
+          <p class="category__lead">
+            Una vitrina de antojos artesanales, preparados con el sabor casero que nos caracteriza.
+            ¡Ideales para regalar, compartir o darte un gusto!
+          </p>
+
+          <!-- MINI-IMÁGENES REFERENCIALES DE POSTRES:
+               Guardadas en la carpeta img/ (puedes sustituir cualquiera por una foto real con el mismo nombre). -->
+          <ul class="dessert-grid">
+            <li class="dessert">
+              <img class="dessert__img" src="img/alfajores.jpg" alt="Alfajores de maicena rellenos de manjar" width="120" height="120" loading="lazy">
+              <strong>Alfajores</strong>
+              <small>Suaves y rellenos de manjar</small>
+            </li>
+            <li class="dessert">
+              <img class="dessert__img" src="img/kekes.jpg" alt="Keke de casa artesanal recién horneado" width="120" height="120" loading="lazy">
+              <strong>Kekes de casa</strong>
+              <small>De cualquier sabor</small>
+            </li>
+            <li class="dessert">
+              <img class="dessert__img" src="img/empanadas.jpg" alt="Empanadas caseras doraditas al horno" width="120" height="120" loading="lazy">
+              <strong>Empanadas</strong>
+              <small>Doraditas y caseras</small>
+            </li>
+            <li class="dessert">
+              <img class="dessert__img" src="img/cheesecake.jpg" alt="Porción de cheesecake con frutos rojos" width="120" height="120" loading="lazy">
+              <strong>Cheesecake</strong>
+              <small>Cremoso e irresistible</small>
+            </li>
+            <li class="dessert">
+              <img class="dessert__img" src="img/tres-leches.jpg" alt="Porción de torta tres leches casera" width="120" height="120" loading="lazy">
+              <strong>Tres leches</strong>
+              <small>Húmedo y esponjoso</small>
+            </li>
+            <li class="dessert">
+              <img class="dessert__img" src="img/tartaletas.jpg" alt="Tartaleta artesanal con frutas frescas" width="120" height="120" loading="lazy">
+              <strong>Tartaletas</strong>
+              <small>Frutales y crocantes</small>
+            </li>
+            <li class="dessert">
+              <img class="dessert__img" src="img/pionono.jpg" alt="Pionono casero enrollado relleno de manjar" width="120" height="120" loading="lazy">
+              <strong>Pionono</strong>
+              <small>Enrollado de manjar</small>
+            </li>
+            <li class="dessert">
+              <img class="dessert__img" src="img/mil-hojas.jpg" alt="Postre mil hojas relleno en capas" width="120" height="120" loading="lazy">
+              <strong>Mil hojas</strong>
+              <small>Capas de pura delicia</small>
+            </li>
+          </ul>
+
+          <p class="dessert-more">✦ ¡Y mucha más variedad artesanal según temporada y pedido! ✦</p>
+        </div>
+
+        <figure class="category__media category__media--square">
+          <!-- IMAGEN 3 de 4 (TAMAÑO PEQUEÑO – formato cuadrado)
+               Imagen referencial de Unsplash. REEMPLAZAR por una foto real de tus postres.
+               Ej.: src="img/postres.jpg"  (recomendado: cuadrada, 600x600 px) -->
+          <img
+            src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=600&h=600&q=80"
+            alt="Postre artesanal cremoso decorado con frutos rojos"
+            width="600" height="600">
+          <figcaption class="sticker" aria-hidden="true">¡Hecho<br>en casa!</figcaption>
+        </figure>
+
+      </div>
+    </section>
+
+    <!-- ---------- 2.3 COMIDAS PARA EVENTOS ---------- -->
+    <section class="category category--events">
+      <div class="container">
+
+        <figure class="banner">
+          <!-- IMAGEN 4 de 4 (TAMAÑO PANORÁMICO – ancho completo y baja altura)
+               Imagen referencial de Unsplash. REEMPLAZAR por una foto real de tus platos/eventos.
+               Ej.: src="img/comidas-eventos.jpg"  (recomendado: horizontal, 1600x600 px) -->
+          <img
+            src="https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&w=1600&h=600&q=80"
+            alt="Mesa de buffet con platos preparados para un evento"
+            width="1600" height="600">
+          <figcaption class="banner__overlay">
+            <p class="category__number category__number--light">03</p>
+            <h2 class="category__title category__title--light">Comidas para eventos</h2>
+            <p>Del postre al plato de fondo: también cocinamos para tu gran celebración.</p>
+          </figcaption>
+        </figure>
+
+        <div class="events__grid">
+          <div class="events__big">
+            <span class="events__num">+50</span>
+            <span class="events__label">platos o la cantidad que tu evento necesite</span>
+          </div>
+
+          <div class="events__text">
+            <p>
+              Preparamos platos para <strong>todo tipo de eventos</strong>: matrimonios, cumpleaños,
+              bautizos, reuniones familiares, celebraciones corporativas y más. Nos adaptamos a
+              tu requerimiento, desde grupos pequeños hasta <strong>+50 platos</strong>,
+              manteniendo siempre el mismo sabor y calidad casera.
+            </p>
+
+            <ol class="process">
+              <li><span>1</span><div><strong>Nos cuentas tu evento</strong>Fecha, tipo de celebración y número de invitados.</div></li>
+              <li><span>2</span><div><strong>Definimos el menú</strong>Elegimos juntos los platos ideales para tu ocasión.</div></li>
+              <li><span>3</span><div><strong>Cocinamos con dedicación</strong>Preparación fresca y artesanal, lista a tiempo.</div></li>
+            </ol>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- FRASE DE MARCA -->
+    <section class="quote">
+      <div class="container">
+        <blockquote class="quote__box">
+          <p>“No solo hacemos postres: creamos momentos dulces que se quedan en el corazón de nuestros clientes.”</p>
+          <cite>— Familia TITA'S</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         4. LLAMADO A LA ACCIÓN FINAL (WHATSAPP)
+         Única interacción de toda la página.
+         ============================================================ -->
+    <section class="cta">
+      <div class="container cta__inner">
+        <p class="eyebrow eyebrow--light">¿Listo para endulzar tu próximo momento?</p>
+        <h2 class="cta__title">Hagamos realidad tu pedido</h2>
+        <p class="cta__text">
+          Tortas, postres o comidas para tu evento: escríbenos y te atenderemos con la calidez y
+          dedicación de siempre.
+        </p>
+
+        <a class="btn-whatsapp"
+           href="https://wa.me/51950657488?text=%C2%A1Hola!%20Acabo%20de%20ver%20la%20p%C3%A1gina%20de%20Reposter%C3%ADa%20Tita%27s%20y%20me%20encantar%C3%ADa%20consultar%20por%20un%20pedido."
+           target="_blank" rel="noopener noreferrer"
+           aria-label="Contactar a Repostería TITA'S por WhatsApp (se abre en una nueva pestaña)">
+          <!-- Icono SVG oficial de WhatsApp -->
+          <svg class="btn-whatsapp__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.510-5.260c.001-5.450 4.436-9.884 9.888-9.884 2.640 0 5.122 1.030 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.450-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.050 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 0 0-3.480-8.413Z"/>
+          </svg>
+          <span>Contactar</span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer__brand">Repostería TITA'S</p>
+      <p>Más de 16 años endulzando tus momentos especiales.</p>
+      <p class="footer__copy">© 2026 Repostería TITA'S. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
